@@ -1,0 +1,213 @@
+.gift-section {
+  padding: 64px 20px;
+  background: var(--color-ivory);
+}
+
+.gift-card {
+  display: grid;
+  gap: 28px;
+  max-width: 780px;
+  margin: 36px auto 0;
+  padding: 28px 22px 24px;
+  border: 1px solid #78866c40;
+  outline: 1px solid #d6c3a066;
+  outline-offset: -7px;
+  background: var(--color-warm);
+  box-shadow: 0 16px 45px -36px #343b3050;
+}
+
+.gift-qr-panel {
+  min-width: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.gift-qr-frame {
+  width: min(100%, 248px);
+  margin: auto;
+  padding: 6px;
+  border: 1px solid #d6c3a080;
+  background: white;
+}
+
+.gift-qr-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.gift-qr-panel figcaption {
+  max-width: 250px;
+  margin: 12px auto 0;
+  color: #6b7164;
+  font-size: 11px;
+  line-height: 1.6;
+  text-wrap: balance;
+}
+
+.gift-details {
+  min-width: 0;
+  text-align: center;
+}
+
+.gift-eyebrow {
+  color: var(--color-olive-deep);
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.gift-bank {
+  margin-top: 4px;
+  color: var(--color-olive-deep);
+  font-family: var(--font-serif);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.gift-account {
+  display: grid;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.gift-account dt {
+  margin-bottom: 3px;
+  color: #6b7164;
+  font-size: 11px;
+}
+
+.gift-account-name {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  overflow-wrap: anywhere;
+}
+
+.gift-account-number {
+  font-size: clamp(20px, 5vw, 25px);
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  line-height: 1.5;
+  user-select: all;
+}
+
+.gift-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.gift-button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 13px;
+  border: 1px solid #78866c70;
+  background: transparent;
+  color: var(--color-olive-deep);
+  font-size: 11px;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 180ms, border-color 180ms;
+}
+
+.gift-button:hover {
+  border-color: var(--color-olive-deep);
+  background: var(--color-mist);
+}
+
+.gift-button--primary {
+  border-color: var(--color-olive-deep);
+  background: var(--color-olive-deep);
+  color: var(--color-warm);
+}
+
+.gift-button--primary:hover {
+  border-color: var(--color-forest);
+  background: var(--color-forest);
+}
+
+.gift-button:focus-visible {
+  outline: 2px solid var(--color-olive-deep);
+  outline-offset: 4px;
+}
+
+.gift-copy-status {
+  min-height: 32px;
+  margin-top: 7px;
+  color: var(--color-olive-deep);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.gift-save-note {
+  max-width: 290px;
+  margin: 0 auto;
+  color: #6b7164;
+  font-size: 11px;
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+
+.gift-thanks {
+  max-width: 430px;
+  margin: 24px auto 0;
+  color: var(--color-olive-deep);
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-style: italic;
+  line-height: 1.5;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.gift-thanks svg {
+  display: block;
+  margin: 0 auto 8px;
+}
+
+@media (min-width: 768px) {
+  .gift-card {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 32px;
+    padding: 40px 34px;
+  }
+
+  .gift-details {
+    padding-left: 28px;
+    border-left: 1px solid #78866c25;
+    text-align: left;
+  }
+
+  .gift-actions {
+    justify-content: flex-start;
+  }
+
+  .gift-save-note {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 359px) {
+  .gift-card {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .gift-button {
+    flex: 1;
+    padding-right: 9px;
+    padding-left: 9px;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+}

@@ -6,7 +6,7 @@ import { ImageReveal, Reveal, WriteIn } from '../components/layout/Section';
 
 export function ThankYouSection() {
   return (
-    <section data-nav="rsvp" className="bg-ivory px-5 pt-6 pb-10 sm:pb-16">
+    <section data-nav="gift" className="bg-ivory px-5 pt-6 pb-10 sm:pb-16">
       <div className="mx-auto max-w-md text-center">
         <Reveal effect="scale" className="border border-olive/25 p-2">
           <ImageReveal>

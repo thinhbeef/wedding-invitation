@@ -12,7 +12,7 @@
  */
 
 import type { LucideIcon } from 'lucide-react';
-import { BookHeart, CalendarHeart, House, Images, MailCheck } from 'lucide-react';
+import { BookHeart, CalendarHeart, House, Images, MailCheck, Gift } from 'lucide-react';
 
 /* ------------------------------------------------------------------ */
 /*  KIỂU DỮ LIỆU                                                       */
@@ -87,7 +87,7 @@ export interface DressCode {
   avoid: ColorSwatch[];
 }
 
-export type SectionId = 'home' | 'story' | 'wedding' | 'gallery' | 'rsvp';
+export type SectionId = 'home' | 'story' | 'wedding' | 'gallery' | 'rsvp' | 'gift';
 
 export interface NavItem {
   id: SectionId;
@@ -244,4 +244,5 @@ export const navItems: NavItem[] = [
   { id: 'wedding', label: 'Wedding', icon: CalendarHeart },
   { id: 'gallery', label: 'Gallery', icon: Images },
   { id: 'rsvp', label: 'RSVP', icon: MailCheck },
+  { id: 'gift', label: 'Mừng cưới', icon: Gift },
 ];

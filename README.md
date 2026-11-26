@@ -134,3 +134,9 @@ src/
   hooks/  utils/  styles/globals.css
 public/images  public/music
 ```
+
+## QR mừng cưới nhà gái
+
+Mục Mừng cưới dùng QR Techcombank của TRAN NGOC NHU Y, số tài khoản `19075626431012`, đọc từ ảnh `album/QR nhà gái.jpg` do gia đình cung cấp. Có nút sao chép số tài khoản và tải QR PNG.
+
+Dữ liệu nằm ở `src/data/weddingGift.json`. Tạo lại SVG/PNG bằng `python scripts/generate-wedding-qr.py` (cần qrcode, Pillow, numpy, opencv-python); script kiểm tra CRC và giải mã ảnh PNG để đối chiếu payload.

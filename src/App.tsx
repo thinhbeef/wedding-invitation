@@ -11,6 +11,7 @@ import { CountdownSection } from './sections/CountdownSection';
 import { DressCodeSection } from './sections/DressCodeSection';
 import { GallerySection } from './sections/GallerySection';
 import { RSVPSection } from './sections/RSVPSection';
+import { GiftSection } from './sections/GiftSection';
 import { ThankYouSection } from './sections/ThankYouSection';
 
 export default function App() {
@@ -49,6 +50,7 @@ export default function App() {
         <DressCodeSection />
         <GallerySection />
         <RSVPSection />
+        <GiftSection />
         <ThankYouSection />
         <div style={{ height: 'var(--nav-space)' }} className="bg-ivory" aria-hidden="true" />
       </main>
